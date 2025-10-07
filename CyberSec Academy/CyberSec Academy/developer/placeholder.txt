@@ -1,0 +1,42 @@
+# معلومات المطور
+
+هذا المجلد يحتوي على معلومات المطور:
+
+## معلومات شخصية:
+- name: محمد المساعيد
+- title: مطور مواقع وتطبيقات
+- specialization: الأمن السيبراني وتطوير الويب
+- experience: 5+ سنوات
+
+## مهارات تقنية:
+- Frontend: HTML5, CSS3, JavaScript, React, Vue.js
+- Backend: Python, Node.js, PHP, Java
+- Database: MySQL, PostgreSQL, MongoDB
+- Security: Penetration Testing, Vulnerability Assessment
+- Tools: Kali Linux, Metasploit, Burp Suite, Wireshark
+
+## مشاريع سابقة:
+- مواقع تجارة إلكترونية
+- تطبيقات ويب تفاعلية
+- أنظمة إدارة محتوى
+- أدوات أمنية مخصصة
+- منصات تعليمية
+
+## شهادات:
+- Certified Ethical Hacker (CEH)
+- CompTIA Security+
+- Certified Information Security Manager (CISM)
+- Web Development Certifications
+
+## وسائل التواصل:
+- Instagram: @1_.1.1_.1
+- Email: developer@cybersec-academy.com
+- LinkedIn: محمد المساعيد
+- GitHub: mohammed-almasaeed
+
+## ملفات إضافية:
+- resume.pdf - السيرة الذاتية
+- portfolio/ - معرض الأعمال
+- certificates/ - الشهادات
+- projects/ - المشاريع
+- contact-info.json - معلومات الاتصال

@@ -1,0 +1,39 @@
+# أدوات الأمن السيبراني
+
+هذا المجلد يحتوي على ملفات إضافية للأدوات:
+
+## ملفات التكوين:
+- nmap-config.xml - إعدادات nMap
+- wireshark-filters.txt - فلاتر Wireshark
+- metasploit-modules.txt - قائمة وحدات Metasploit
+- burp-extensions.json - إضافات Burp Suite
+
+## سكربتات مساعدة:
+- network-scanner.sh - سكريبت مسح الشبكة
+- vulnerability-checker.py - فاحص الثغرات
+- password-cracker.js - كاسر كلمات المرور
+- malware-detector.py - كاشف البرمجيات الخبيثة
+
+## قوائم كلمات المرور:
+- common-passwords.txt - كلمات مرور شائعة
+- dictionary-attack.txt - قاموس الهجمات
+- brute-force-list.txt - قائمة القوة الغاشمة
+- social-engineering.txt - قائمة الهندسة الاجتماعية
+
+## ملفات التمرين:
+- lab-scenarios.json - سيناريوهات المختبر
+- challenge-exercises.md - تمارين التحدي
+- practice-targets.txt - أهداف التدريب
+- solution-guides.pdf - أدلة الحلول
+
+## أدلة الاستخدام:
+- nmap-manual.pdf - دليل nMap
+- wireshark-guide.pdf - دليل Wireshark
+- metasploit-tutorial.pdf - تعليم Metasploit
+- burp-suite-handbook.pdf - كتيب Burp Suite
+
+## ملفات التكوين المتقدمة:
+- kali-setup.sh - إعداد Kali Linux
+- tool-installer.py - مثبت الأدوات
+- environment-config.json - إعدادات البيئة
+- security-policies.xml - سياسات الأمان

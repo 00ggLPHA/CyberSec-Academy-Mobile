@@ -1,0 +1,45 @@
+# Kali Linux Resources
+
+هذا المجلد يحتوي على موارد خاصة بـ Kali Linux:
+
+## ملفات التثبيت:
+- kali-installer.iso - ملف تثبيت Kali Linux
+- kali-live.iso - نسخة مباشرة من Kali
+- kali-mini.iso - نسخة مصغرة
+- kali-netinstall.iso - تثبيت عبر الشبكة
+
+## أدلة التثبيت:
+- installation-guide.pdf - دليل التثبيت الكامل
+- vm-setup.md - إعداد Kali في Virtual Machine
+- dual-boot-guide.pdf - دليل التثبيت المزدوج
+- usb-installer.md - تثبيت على USB
+
+## ملفات التكوين:
+- kali-config.sh - سكريبت إعداد Kali
+- package-list.txt - قائمة الحزم المطلوبة
+- repository-sources.list - مصادر المستودعات
+- network-config.conf - إعدادات الشبكة
+
+## أدوات مخصصة:
+- custom-scripts/ - سكريبتات مخصصة
+- tool-configs/ - ملفات تكوين الأدوات
+- themes/ - سمات واجهة المستخدم
+- wallpapers/ - خلفيات سطح المكتب
+
+## ملفات التدريب:
+- kali-exercises.md - تمارين Kali Linux
+- tool-practice/ - ممارسة الأدوات
+- lab-environments/ - بيئات المختبر
+- challenge-scenarios/ - سيناريوهات التحدي
+
+## فيديوهات تعليمية:
+- installation-videos/ - فيديوهات التثبيت
+- tool-tutorials/ - دروس الأدوات
+- advanced-techniques/ - تقنيات متقدمة
+- troubleshooting/ - حل المشاكل
+
+## ملفات المساعدة:
+- faq.md - الأسئلة الشائعة
+- troubleshooting-guide.pdf - دليل حل المشاكل
+- performance-optimization.md - تحسين الأداء
+- security-hardening.md - تعزيز الأمان

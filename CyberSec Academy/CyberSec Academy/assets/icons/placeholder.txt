@@ -1,0 +1,44 @@
+# أيقونات الموقع
+
+هذا المجلد يحتوي على أيقونات عالية الجودة للموقع:
+
+## أيقونات الأدوات:
+- nmap-icon.svg - أيقونة nMap
+- wireshark-icon.svg - أيقونة Wireshark
+- metasploit-icon.svg - أيقونة Metasploit
+- burp-icon.svg - أيقونة Burp Suite
+- john-icon.svg - أيقونة John the Ripper
+- aircrack-icon.svg - أيقونة Aircrack-ng
+- zap-icon.svg - أيقونة OWASP ZAP
+- sqlmap-icon.svg - أيقونة SQLMap
+- hydra-icon.svg - أيقونة Hydra
+- nikto-icon.svg - أيقونة Nikto
+- nessus-icon.svg - أيقونة Nessus
+- maltego-icon.svg - أيقونة Maltego
+- cobalt-icon.svg - أيقونة Cobalt Strike
+- ghidra-icon.svg - أيقونة Ghidra
+- volatility-icon.svg - أيقونة Volatility
+
+## أيقونات الموقع:
+- cyber-icon.ico - أيقونة الموقع الرئيسية
+- shield-icon.svg - أيقونة الحماية
+- lock-icon.svg - أيقونة القفل
+- key-icon.svg - أيقونة المفتاح
+- bug-icon.svg - أيقونة الثغرة
+- network-icon.svg - أيقونة الشبكة
+- database-icon.svg - أيقونة قاعدة البيانات
+- memory-icon.svg - أيقونة الذاكرة
+
+## مواصفات الأيقونات:
+- تنسيق: SVG (قابل للتوسع)
+- حجم: 64x64 بكسل (أساسي)
+- ألوان: متوافقة مع سمة الموقع
+- شفافية: مدعومة
+- متوافقة مع جميع المتصفحات
+
+## استخدام الأيقونات:
+- في بطاقات الأدوات
+- في شريط التنقل
+- في الأزرار
+- في العناوين
+- في التذييل

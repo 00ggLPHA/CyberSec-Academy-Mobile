@@ -1,0 +1,32 @@
+# صور عالية الدقة للأدوات الأمنية
+
+هذا المجلد يحتوي على صور عالية الدقة للأدوات الأمنية المختلفة:
+
+## الأدوات المتوفرة:
+- nmap-demo.png - شاشة عرض أداة nMap
+- wireshark-demo.png - واجهة Wireshark
+- metasploit-demo.png - شاشة Metasploit
+- burp-demo.png - واجهة Burp Suite
+- john-demo.png - أداة John the Ripper
+- aircrack-demo.png - Aircrack-ng
+- zap-demo.png - OWASP ZAP
+- sqlmap-demo.png - SQLMap
+- hydra-demo.png - Hydra
+- nikto-demo.png - Nikto
+- nessus-demo.png - Nessus
+- maltego-demo.png - Maltego
+- cobalt-demo.png - Cobalt Strike
+- ghidra-demo.png - Ghidra
+- volatility-demo.png - Volatility
+
+## ملاحظات:
+- جميع الصور بدقة عالية (1920x1080 أو أعلى)
+- تنسيق PNG مع شفافية
+- محسنة للويب مع ضغط مناسب
+- متوافقة مع جميع المتصفحات
+
+## مصادر الصور:
+- لقطات شاشة حقيقية للأدوات
+- رسوم توضيحية احترافية
+- أيقونات عالية الجودة
+- خلفيات مناسبة للمحتوى

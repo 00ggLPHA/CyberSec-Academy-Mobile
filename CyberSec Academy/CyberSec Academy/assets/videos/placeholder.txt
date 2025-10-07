@@ -1,0 +1,34 @@
+# فيديوهات تعليمية
+
+هذا المجلد يحتوي على فيديوهات تعليمية عالية الجودة:
+
+## فيديوهات Kali Linux:
+- kali-installation-1.mp4 - تثبيت Kali Linux - الجزء الأول
+- kali-installation-2.mp4 - تثبيت Kali Linux - الجزء الثاني
+- kali-setup.mp4 - إعداد Kali Linux
+- kali-tools-overview.mp4 - نظرة عامة على أدوات Kali
+
+## فيديوهات الأدوات:
+- nmap-tutorial.mp4 - تعلم استخدام nMap
+- wireshark-basics.mp4 - أساسيات Wireshark
+- metasploit-intro.mp4 - مقدمة في Metasploit
+- burp-suite-guide.mp4 - دليل Burp Suite
+
+## فيديوهات التجارب العملية:
+- network-scanning.mp4 - مسح الشبكات
+- vulnerability-assessment.mp4 - تقييم الثغرات
+- penetration-testing.mp4 - اختبار الاختراق
+- malware-analysis.mp4 - تحليل البرمجيات الخبيثة
+
+## مواصفات الفيديوهات:
+- دقة: 1920x1080 (Full HD)
+- تنسيق: MP4 (H.264)
+- مدة: 5-15 دقيقة لكل فيديو
+- صوت: عالي الجودة
+- ترجمات: عربية وإنجليزية
+
+## مصادر الفيديوهات:
+- تسجيلات شاشة عالية الجودة
+- شرح صوتي واضح
+- أمثلة عملية
+- تمارين تفاعلية
